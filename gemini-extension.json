@@ -1,0 +1,11 @@
+{
+  "name": "inboxplenty",
+  "version": "1.0.0",
+  "description": "Sending mailboxes, warm-up and email sequences by chat: write email sequences, review each email before it goes out, stop a sequence when someone replies, read every reply in one inbox and track warm-up for each mailbox.",
+  "mcpServers": {
+    "inboxplenty": {
+      "httpUrl": "https://app.inboxplenty.com/api/v0/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

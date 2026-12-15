@@ -1,0 +1,15 @@
+{
+  "name": "inboxplenty-plugin",
+  "owner": {
+    "name": "InboxPlenty",
+    "url": "https://inboxplenty.com"
+  },
+  "plugins": [
+    {
+      "name": "inboxplenty",
+      "source": "./",
+      "description": "Sending mailboxes, warm-up and email sequences by chat."
+    }
+  ],
+  "description": "InboxPlenty's plugin for sending mailboxes, warm-up and email sequences by chat."
+}

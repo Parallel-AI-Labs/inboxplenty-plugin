@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "inboxplenty": { "type": "http", "url": "https://app.inboxplenty.com/api/v0/mcp" }
+  }
+}

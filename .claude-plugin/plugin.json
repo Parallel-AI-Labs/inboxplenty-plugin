@@ -1,0 +1,21 @@
+{
+  "name": "inboxplenty",
+  "version": "1.0.0",
+  "description": "Sending mailboxes, warm-up and email sequences by chat: write email sequences, review each email before it goes out, stop a sequence when someone replies, read every reply in one inbox and track warm-up for each mailbox.",
+  "author": {
+    "name": "InboxPlenty",
+    "url": "https://inboxplenty.com"
+  },
+  "homepage": "https://inboxplenty.com",
+  "repository": "https://github.com/Parallel-AI-Labs/inboxplenty-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "email-sequences",
+    "outreach",
+    "warm-up",
+    "inbox",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://inboxplenty.com/privacy"
+}
